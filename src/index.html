@@ -9,8 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Vườn chữ">
 <link rel="icon" href="img/1f425.webp">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
+<!--PWA-->
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -28,6 +27,5 @@ cover(); loadVoice();
 addEventListener('pointerdown', () => music(), { once: true });
 linkCloud(() => { if (app.querySelector('.home')) home(); });
 </script>
-<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>
